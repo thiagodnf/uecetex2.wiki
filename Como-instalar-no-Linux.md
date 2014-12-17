@@ -8,3 +8,12 @@ sudo apt-get install texlive texlive-latex-extra texlive-lang-portuguese texlive
 ```sh
 make
 ```
+Se o erro:
+```sh
+! LaTeX Error: Command \su@ExpandTwoArgs already defined.
+               Or name \end... illegal, see p.192 of the manual.
+```
+Aparecer na hora de compilar você deve acessar
+```sh
+sudo gedit /usr/share/texlive/texmf-dist/tex/latex/substr/substr.sty
+```
