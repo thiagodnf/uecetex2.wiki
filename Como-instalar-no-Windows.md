@@ -10,7 +10,7 @@ MiKTex provê as ferramentas necessárias para preparar documentos utilizando a 
 
 ## Instalando o TeXstudio
 
-Para editar o código em LaTeX nós recomendamos o uso da IDE TeXstudio. O TeXstudio é uma IDE LaTeX que provê um suporte de escrita moderno tais como corretor de texto e realce das palavras em latex.
+Para editar o código em LaTeX recomendo o uso da IDE TeXstudio. O TeXstudio é uma IDE LaTeX que provê um suporte de escrita moderno tais como corretor de texto e realce das palavras em latex.
 
 **Passo 1:** Acesse http://texstudio.sourceforge.net/ e baixe a última versão do TeXstudio
 
