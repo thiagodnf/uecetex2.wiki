@@ -4,7 +4,7 @@ O abnTeX2 é distribuído com o TeXLive 2013 e superiores. Se a distribuição L
 
 **Passo 1:** Instale os seguintes pacotes do Latex na linha de comando:
 ```sh
-sudo apt-get install texlive texlive-latex-extra texlive-lang-portuguese texlive-publishers texlive-science
+sudo apt-get install texlive texlive-latex-extra texlive-lang-portuguese texlive-publishers texlive-science texlive-fonts-recomended
 ```
 **Passo 2:** Acesse a pasta onde você baixou o ueceTeX2
 
