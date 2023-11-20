@@ -14,7 +14,7 @@ _Nenhum disponível_
 |--------|----------|----------|
 | Bruno Lopes | 2015.1 | Link não disponível |
 | Filipe Fernandes | 2015.1 | Link não disponível |
-| Thiago Nascimento | 2015.1 | Link não disponível |
+| Thiago Ferreira | 2015.1 | Link não disponível |
 
 ### Teses de Doutorados
 
