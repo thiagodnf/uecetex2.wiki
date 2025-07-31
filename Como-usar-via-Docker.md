@@ -15,10 +15,15 @@ No terminal, navegue até a pasta do projeto.
 
 **🛠️ Passo 4: Execute**
 
-Execute os comandos abaixo:
+Execute os comandos abaixo para criar a imagem:
 
 ```sh
 docker build -t uecetex2 .
+```
+
+Finalmente, compile o projeto:
+
+```sh
 docker run --rm -v "$(pwd)":/build --name uecetex2 uecetex2
 ```
 
