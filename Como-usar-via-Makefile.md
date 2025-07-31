@@ -8,6 +8,12 @@ sudo apt install texlive-full make
 
 Entretanto, este processo pode levar muito tempo dependendo do desempenho da sua máquina. Alguns usuários relatam que esse processo pode chegar a 5 horas. A solução mais simples (e que costuma funcionar) é apenas pressionar `Enter` repetidamente até que a instalação continue.
 
+Finalmente, você pode acessar a pasta do projeto usando o Terminal e digitar:
+
+```sh
+make
+```
+
 ## MacOS
 
 Se você instalar o `texlive-lite` no macOS, será necessário instalar manualmente alguns pacotes essenciais com o comando:
