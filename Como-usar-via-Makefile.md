@@ -1,4 +1,4 @@
-Se você instalar o texlive-lite no macOS, será necessário instalar manualmente alguns pacotes essenciais com o comando:
+Se você instalar o `texlive-lite` no macOS, será necessário instalar manualmente alguns pacotes essenciais com o comando:
 
 ```sh
 sudo tlmgr install abntex2 glossaries paracol catchfile collection-fontsrecommended
