@@ -3,7 +3,7 @@
 
 **🚀 Step 1: Requisitos**
 
-Instale o Docker: [docs.docker.com/engine/install](https://docs.docker.com/engine/install). Siga as instruções conforme seu sistema operacional.
+Instale Docker no seu computador. Acesse [docs.docker.com/engine/install](https://docs.docker.com/engine/install) e siga as instruções conforme seu sistema operacional.
 
 **📥 Step 2: Baixe**
 
