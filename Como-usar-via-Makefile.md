@@ -6,6 +6,7 @@ Recomendamos a instalação da versão completa do LaTeX em seu computador. O pr
 sudo apt install texlive-full
 ```
 
+## MacOS
 
 Se você instalar o `texlive-lite` no macOS, será necessário instalar manualmente alguns pacotes essenciais com o comando:
 
