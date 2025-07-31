@@ -3,7 +3,7 @@
 Recomendamos a instalação da versão completa do LaTeX em seu computador. O processo baixa cerca de 3,5 GB da internet e exige aproximadamente 6,5 GB de espaço em disco.
 
 ```sh
-sudo apt install texlive-full
+sudo apt install texlive-full make
 ```
 
 ## MacOS
