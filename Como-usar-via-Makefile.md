@@ -1,6 +1,6 @@
 ## Ubuntu 22.04
 
-Primeiro, instale o LaTeX em seu computador. Recomendamos a instalação da versão completa, que pode ocupar cerca de 3,5 GB de espaço em disco.
+Recomendamos a instalação da versão completa do LaTeX em seu computador. O processo baixa cerca de 3,5 GB da internet e exige aproximadamente 6,5 GB de espaço em disco.
 
 ```sh
 sudo apt install texlive-full
