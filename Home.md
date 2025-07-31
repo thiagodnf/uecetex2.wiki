@@ -1,4 +1,8 @@
-![Logo](https://raw.githubusercontent.com/thiagodnf/uecetex2/master/figuras/uecetex2-logo.png)
+<picture >
+	<source srcset="/thiagodnf/uecetex2/blob/master/figuras/uecetex2-logo-dark-mode.png" media="(prefers-color-scheme: dark)">
+	<img src="/thiagodnf/uecetex2/blob/master/figuras/uecetex2-logo-light-mode.png" width="500px">
+</picture>
+<br/><br/>
 
 Bem-vindo a Wiki do ueceTeX2!
 
