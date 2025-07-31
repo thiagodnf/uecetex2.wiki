@@ -1,8 +1,13 @@
-If you install `texlive-lite` on Mac, you must install the following packages:
+Se você instalar o texlive-lite no macOS, será necessário instalar manualmente alguns pacotes essenciais com o comando:
 
 ```sh
-sudo tlmgr install abntex2
-sudo tlmgr install glossaries
-sudo tlmgr install paracol
-sudo tlmgr install catchfile
+sudo tlmgr install abntex2 glossaries paracol catchfile collection-fontsrecommended
 ```
+
+Depois, basta executar:
+
+```sh
+make
+```
+
+Isso garante que seu ambiente esteja pronto para compilar o projeto corretamente.
