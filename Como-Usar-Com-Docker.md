@@ -1,6 +1,18 @@
-Base o projeto no seu computador, abra o terminal na pasta do projeto e digite:
+## Step 1
+Instale o Docker: [docs.docker.com/engine/install](https://docs.docker.com/engine/install). Siga as instruções conforme seu sistema operacional.
+
+## Step 2
+Clone ou baixe o projeto no seu computador.
+
+## Step 3
+No terminal, navegue até a pasta do projeto.
+
+## Step 4
+Execute os comandos abaixo:
 
 ```sh
 docker build -t uecetex2 .
-docker run --rm -v .:/build  --name uecetex2 uecetex2
+docker run --rm -v "$(pwd)":/build --name uecetex2 uecetex2
 ```
+
+Se tudo correu bem, você verá um `documento.pdf` na pasta raiz do projeto.
