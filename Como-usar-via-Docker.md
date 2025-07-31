@@ -1,19 +1,19 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Docker_logo.png" alt="Docker Logo" width="400px">
 <br><br/>
 
-**Step 1**
+**🚀Step 1: Requisitos**
 
 Instale o Docker: [docs.docker.com/engine/install](https://docs.docker.com/engine/install). Siga as instruções conforme seu sistema operacional.
 
-**Step 2**
+**📥Step 2: Baixe**
 
 Clone ou baixe o projeto no seu computador.
 
-**Step 3**
+**📂Step 3: Navegue**
 
 No terminal, navegue até a pasta do projeto.
 
-**Step 4**
+**🛠️Step 4: Execute**
 
 Execute os comandos abaixo:
 
