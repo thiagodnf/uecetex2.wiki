@@ -19,7 +19,7 @@ make
 Se você instalar o `texlive-lite` no macOS, será necessário instalar manualmente alguns pacotes essenciais com o comando:
 
 ```sh
-sudo tlmgr install abntex2 glossaries paracol catchfile collection-fontsrecommended multirow algorithm2e ifoddpage relsize lipsum
+sudo tlmgr install abntex2 glossaries enumitem paracol catchfile algorithms collection-fontsrecommended multirow algorithm2e ifoddpage relsize lipsum
 ```
 
 Depois, basta executar:
